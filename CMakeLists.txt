@@ -2928,7 +2928,7 @@ endif()
 
 # RTCESL middleware code for cm23 core
 if (CONFIG_MCUX_COMPONENT_middleware.rtcesl.cm23)
-    mcux_component_version(4.9.0)
+    mcux_component_version(4.9.1)
 
     mcux_add_include(
         INCLUDES
@@ -3545,7 +3545,7 @@ endif()
 
 # RTCESL middleware code for cm0 core
 if (CONFIG_MCUX_COMPONENT_middleware.rtcesl.cm0)
-    mcux_component_version(4.8.1)
+    mcux_component_version(4.9)
 
     mcux_add_include(
         INCLUDES
