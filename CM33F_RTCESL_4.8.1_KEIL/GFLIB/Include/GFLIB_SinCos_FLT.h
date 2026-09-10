@@ -74,10 +74,12 @@ extern float_t GFLIB_Cos_FLTa_FC(acc32_t a32AngleExt);
 static inline void GFLIB_SinCos_FLTa_FCi(register acc32_t a32AngleExt, register GMCLIB_2COOR_SINCOS_T_FLT *fltSinCos)
 {    
     register float_t fltSin;
+	volatile register float_t fltSinTemp;
     fltSin = GFLIB_Sin_FLTa_FC(a32AngleExt);
-    fltSinCos->fltSin = fltSin; 
-    /* Used constant 1.00000096F=1.00000048F*1.00000048F instead of 1.0F because its max square sin return value */    
-    fltSin = GFLIB_Sqrt_FLT_Asmi(1.00000096F - fltSin * fltSin);
+    fltSinCos->fltSin = fltSin;
+    fltSinTemp = fltSin * fltSin;
+    /* Used constant 1.00000120000036F=1.0000006F*1.0000006F instead of 1.0F because its max square sin return value */
+    fltSin = GFLIB_Sqrt_FLT_Asmi(1.00000120000036F - fltSinTemp);
     /* Adjust result sign for all quadrants, sqrt returns positive values only. */  
     if (a32AngleExt > ACC32(0.5) || a32AngleExt < ACC32(-0.5))
     {    
