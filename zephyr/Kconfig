@@ -1,0 +1,11 @@
+# Copyright 2026 NXP
+# SPDX-License-Identifier: Apache-2.0
+
+config RTCESL
+	bool "NXP RTCESL real-time control math library"
+	help
+	  Enables the NXP Real-Time Control Embedded Software Library (RTCESL).
+	  This library provides optimized fixed-point and floating-point math
+	  primitives for motor control algorithms (MLIB, GFLIB, GMCLIB, GDFLIB,
+	  AMCLIB, PCLIB) as pre-built static libraries for each supported Cortex-M
+	  core variant (CM33F, CM4F, CM7F, CM0, CM23, CM85F).
