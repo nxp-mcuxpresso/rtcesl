@@ -3720,23 +3720,26 @@ if (CONFIG_MCUX_COMPONENT_middleware.rtcesl.cm23)
 
     mcux_add_source(
         SOURCES
-            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/amclib.h
-            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/AMCLIB_AngleTrackObsrv_F32.h
-            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/AMCLIB_CtrlFluxWkng_A32.h
-            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/AMCLIB_PMSMBemfObsrvAB_A32.h
-            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/AMCLIB_PMSMBemfObsrvDQ_A32.h
-            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/AMCLIB_TrackObsrv_F32.h
-            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/amclib_types.h
-            CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/gdflib.h
-            CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/GDFLIB_FilterExp_F32.h
-            CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/GDFLIB_FilterIIR1_F32.h
-            CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/GDFLIB_FilterIIR2_F32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\amclib.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\AMCLIB_AngleTrackObsrv_F32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\AMCLIB_CtrlFluxWkng_A32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\AMCLIB_PMSMBemfObsrvAB_A32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\AMCLIB_PMSMBemfObsrvDQ_A32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\AMCLIB_PMSMBemfObsrvDQMAU_A32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\AMCLIB_TrackObsrv_F32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\amclib_types.h
+            CM23_RTCESL_4.9.3_IAR/GDFLIB\Include\gdflib.h
+            CM23_RTCESL_4.9.3_IAR/GDFLIB\Include\GDFLIB_FilterExp_F32.h
+            CM23_RTCESL_4.9.3_IAR/GDFLIB\Include\GDFLIB_FilterIIR1_F32.h
+            CM23_RTCESL_4.9.3_IAR/GDFLIB\Include\GDFLIB_FilterIIR2_F32.h
             CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/GDFLIB_FilterMA_A32.h
             CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/GDFLIB_FilterMA_A32_Asmi.h
             CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/gdflib_types.h
             CM23_RTCESL_4.9.3_IAR/GFLIB/Include/gflib.h
             CM23_RTCESL_4.9.3_IAR/GFLIB/Include/GFLIB_Atan_F32.h
+            CM23_RTCESL_4.9.3_IAR/GFLIB/Include/GFLIB_AtanMAU_F32.h
             CM23_RTCESL_4.9.3_IAR/GFLIB/Include/GFLIB_AtanYX_F32.h
+            CM23_RTCESL_4.9.3_IAR/GFLIB/Include/GFLIB_AtanYXMAU_F32.h
             CM23_RTCESL_4.9.3_IAR/GFLIB/Include/GFLIB_CtrlBetaIPp_A32.h
             CM23_RTCESL_4.9.3_IAR/GFLIB/Include/GFLIB_CtrlPIp_A32.h
             CM23_RTCESL_4.9.3_IAR/GFLIB/Include/GFLIB_DFlexRamp_A32.h
@@ -3892,33 +3895,36 @@ if (CONFIG_MCUX_COMPONENT_middleware.rtcesl.cm23)
             CM23_RTCESL_4.9.3_IAR/PCLIB/Include/pclib.h
             CM23_RTCESL_4.9.3_IAR/PCLIB/Include/PCLIB_Ctrl2P2Z_F16.h
             CM23_RTCESL_4.9.3_IAR/PCLIB/Include/PCLIB_Ctrl3P3Z_F16.h
-            CM23_RTCESL_4.9.3_IAR/PCLIB/Include/PCLIB_CtrlPI_F16.h
-            CM23_RTCESL_4.9.3_IAR/PCLIB/Include/PCLIB_CtrlPIandLPFilter_F16.h
-            CM23_RTCESL_4.9.3_IAR/PCLIB/Include/PCLIB_CtrlPID_F16.h
-            CM23_RTCESL_4.9.3_IAR/PCLIB/Include/pclib_types.h
+            CM23_RTCESL_4.9.3_MCUXPCLIB/Include/PCLIB_CtrlPI_F16.h
+            CM23_RTCESL_4.9.3_MCUXPCLIB/Include/PCLIB_CtrlPIandLPFilter_F16.h
+            CM23_RTCESL_4.9.3_MCUXPCLIB/Include/PCLIB_CtrlPID_F16.h
+            CM23_RTCESL_4.9.3_MCUXPCLIB/Include/pclib_types.h
         TOOLCHAINS iar
         CORES cm23
     )
 
     mcux_add_source(
         SOURCES
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/amclib.h
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/AMCLIB_AngleTrackObsrv_F32.h
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/AMCLIB_CtrlFluxWkng_A32.h
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/AMCLIB_PMSMBemfObsrvAB_A32.h
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/AMCLIB_PMSMBemfObsrvDQ_A32.h
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/AMCLIB_TrackObsrv_F32.h
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/amclib_types.h
-            CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/gdflib.h
-            CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/GDFLIB_FilterExp_F32.h
-            CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/GDFLIB_FilterIIR1_F32.h
-            CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/GDFLIB_FilterIIR2_F32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\amclib.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\AMCLIB_AngleTrackObsrv_F32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\AMCLIB_CtrlFluxWkng_A32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\AMCLIB_PMSMBemfObsrvAB_A32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\AMCLIB_PMSMBemfObsrvDQ_A32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\AMCLIB_PMSMBemfObsrvDQMAU_A32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\AMCLIB_TrackObsrv_F32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\amclib_types.h
+            CM23_RTCESL_4.9.3_KEIL/GDFLIB\Include\gdflib.h
+            CM23_RTCESL_4.9.3_KEIL/GDFLIB\Include\GDFLIB_FilterExp_F32.h
+            CM23_RTCESL_4.9.3_KEIL/GDFLIB\Include\GDFLIB_FilterIIR1_F32.h
+            CM23_RTCESL_4.9.3_KEIL/GDFLIB\Include\GDFLIB_FilterIIR2_F32.h
             CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/GDFLIB_FilterMA_A32.h
             CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/GDFLIB_FilterMA_A32_Asmi.h
             CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/gdflib_types.h
             CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/gflib.h
             CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_Atan_F32.h
+            CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_AtanMAU_F32.h
             CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_AtanYX_F32.h
+            CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_AtanYXMAU_F32.h
             CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_CtrlBetaIPp_A32.h
             CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_CtrlPIp_A32.h
             CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_DFlexRamp_A32.h
@@ -3944,7 +3950,7 @@ if (CONFIG_MCUX_COMPONENT_middleware.rtcesl.cm23)
             CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_Sqrt_F16.h
             CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_Sqrt_F32.h
             CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_SqrtMAU_F16.h
-            CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_SqrtMAU_F32.h	
+            CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_SqrtMAU_F32.h
             CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/gflib_types.h
             CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_UpperLimit_F16.h
             CM23_RTCESL_4.9.3_KEIL/GFLIB/Include/GFLIB_UpperLimit_F32.h
@@ -4001,10 +4007,10 @@ if (CONFIG_MCUX_COMPONENT_middleware.rtcesl.cm23)
             CM23_RTCESL_4.9.3_KEIL/MLIB/Include/MLIB_MacRnd_A32.h
             CM23_RTCESL_4.9.3_KEIL/MLIB/Include/MLIB_MacRnd_A32_Asmi.h
             CM23_RTCESL_4.9.3_KEIL/MLIB/Include/MLIB_MacRnd_F16.h
-            CM23_RTCESL_4.9.3_KEIL/MLIB/Include/MLIB_MacRnd_F16_Asmi.h
+	        CM23_RTCESL_4.9.3_KEIL/MLIB/Include/MLIB_MacRnd_F16_Asmi.h
             CM23_RTCESL_4.9.3_KEIL/MLIB/Include/MLIB_MacRnd_F32.h
             CM23_RTCESL_4.9.3_KEIL/MLIB/Include/MLIB_MacRnd_F32_Asmi.h
-	    CM23_RTCESL_4.9.3_KEIL/MLIB/Include/MLIB_MAU.h
+            CM23_RTCESL_4.9.3_KEIL/MLIB/Include/MLIB_MAU.h
             CM23_RTCESL_4.9.3_KEIL/MLIB/Include/MLIB_Mnac_A32.h
             CM23_RTCESL_4.9.3_KEIL/MLIB/Include/MLIB_Mnac_F16.h
             CM23_RTCESL_4.9.3_KEIL/MLIB/Include/MLIB_Mnac_F16_Asmi.h
@@ -4074,33 +4080,36 @@ if (CONFIG_MCUX_COMPONENT_middleware.rtcesl.cm23)
             CM23_RTCESL_4.9.3_KEIL/PCLIB/Include/pclib.h
             CM23_RTCESL_4.9.3_KEIL/PCLIB/Include/PCLIB_Ctrl2P2Z_F16.h
             CM23_RTCESL_4.9.3_KEIL/PCLIB/Include/PCLIB_Ctrl3P3Z_F16.h
-            CM23_RTCESL_4.9.3_KEIL/PCLIB/Include/PCLIB_CtrlPI_F16.h
-            CM23_RTCESL_4.9.3_KEIL/PCLIB/Include/PCLIB_CtrlPIandLPFilter_F16.h
-            CM23_RTCESL_4.9.3_KEIL/PCLIB/Include/PCLIB_CtrlPID_F16.h
-            CM23_RTCESL_4.9.3_KEIL/PCLIB/Include/pclib_types.h
+            CM23_RTCESL_4.9.3_MCUXPCLIB/Include/PCLIB_CtrlPI_F16.h
+            CM23_RTCESL_4.9.3_MCUXPCLIB/Include/PCLIB_CtrlPIandLPFilter_F16.h
+            CM23_RTCESL_4.9.3_MCUXPCLIB/Include/PCLIB_CtrlPID_F16.h
+            CM23_RTCESL_4.9.3_MCUXPCLIB/Include/pclib_types.h
         TOOLCHAINS mdk
         CORES cm23
     )
 
     mcux_add_source(
         SOURCES
-            CM23_RTCESL_4.9.3_MCUX/AMCLIB/Include/amclib.h
-            CM23_RTCESL_4.9.3_MCUX/AMCLIB/Include/AMCLIB_AngleTrackObsrv_F32.h
-            CM23_RTCESL_4.9.3_MCUX/AMCLIB/Include/AMCLIB_CtrlFluxWkng_A32.h
-            CM23_RTCESL_4.9.3_MCUX/AMCLIB/Include/AMCLIB_PMSMBemfObsrvAB_A32.h
-            CM23_RTCESL_4.9.3_MCUX/AMCLIB/Include/AMCLIB_PMSMBemfObsrvDQ_A32.h
-            CM23_RTCESL_4.9.3_MCUX/AMCLIB/Include/AMCLIB_TrackObsrv_F32.h
-            CM23_RTCESL_4.9.3_MCUX/AMCLIB/Include/amclib_types.h
-            CM23_RTCESL_4.9.3_MCUX/GDFLIB/Include/gdflib.h
-            CM23_RTCESL_4.9.3_MCUX/GDFLIB/Include/GDFLIB_FilterExp_F32.h
-            CM23_RTCESL_4.9.3_MCUX/GDFLIB/Include/GDFLIB_FilterIIR1_F32.h
-            CM23_RTCESL_4.9.3_MCUX/GDFLIB/Include/GDFLIB_FilterIIR2_F32.h
+            CM23_RTCESL_4.9.3_MCUX/AMCLIB\Include\amclib.h
+            CM23_RTCESL_4.9.3_MCUX/AMCLIB\Include\AMCLIB_AngleTrackObsrv_F32.h
+            CM23_RTCESL_4.9.3_MCUX/AMCLIB\Include\AMCLIB_CtrlFluxWkng_A32.h
+            CM23_RTCESL_4.9.3_MCUX/AMCLIB\Include\AMCLIB_PMSMBemfObsrvAB_A32.h
+            CM23_RTCESL_4.9.3_MCUX/AMCLIB\Include\AMCLIB_PMSMBemfObsrvDQ_A32.h
+            CM23_RTCESL_4.9.3_MCUX/AMCLIB\Include\AMCLIB_PMSMBemfObsrvDQMAU_A32.h
+            CM23_RTCESL_4.9.3_MCUX/AMCLIB\Include\AMCLIB_TrackObsrv_F32.h
+            CM23_RTCESL_4.9.3_MCUX/AMCLIB\Include\amclib_types.h
+            CM23_RTCESL_4.9.3_MCUX/GDFLIB\Include\gdflib.h
+            CM23_RTCESL_4.9.3_MCUX/GDFLIB\Include\GDFLIB_FilterExp_F32.h
+            CM23_RTCESL_4.9.3_MCUX/GDFLIB\Include\GDFLIB_FilterIIR1_F32.h
+            CM23_RTCESL_4.9.3_MCUX/GDFLIB\Include\GDFLIB_FilterIIR2_F32.h
             CM23_RTCESL_4.9.3_MCUX/GDFLIB/Include/GDFLIB_FilterMA_A32.h
             CM23_RTCESL_4.9.3_MCUX/GDFLIB/Include/GDFLIB_FilterMA_A32_Asmi.h
             CM23_RTCESL_4.9.3_MCUX/GDFLIB/Include/gdflib_types.h
             CM23_RTCESL_4.9.3_MCUX/GFLIB/Include/gflib.h
             CM23_RTCESL_4.9.3_MCUX/GFLIB/Include/GFLIB_Atan_F32.h
+            CM23_RTCESL_4.9.3_MCUX/GFLIB/Include/GFLIB_AtanMAU_F32.h
             CM23_RTCESL_4.9.3_MCUX/GFLIB/Include/GFLIB_AtanYX_F32.h
+            CM23_RTCESL_4.9.3_MCUX/GFLIB/Include/GFLIB_AtanYXMAU_F32.h
             CM23_RTCESL_4.9.3_MCUX/GFLIB/Include/GFLIB_CtrlBetaIPp_A32.h
             CM23_RTCESL_4.9.3_MCUX/GFLIB/Include/GFLIB_CtrlPIp_A32.h
             CM23_RTCESL_4.9.3_MCUX/GFLIB/Include/GFLIB_DFlexRamp_A32.h
@@ -4183,10 +4192,10 @@ if (CONFIG_MCUX_COMPONENT_middleware.rtcesl.cm23)
             CM23_RTCESL_4.9.3_MCUX/MLIB/Include/MLIB_MacRnd_A32.h
             CM23_RTCESL_4.9.3_MCUX/MLIB/Include/MLIB_MacRnd_A32_Asmi.h
             CM23_RTCESL_4.9.3_MCUX/MLIB/Include/MLIB_MacRnd_F16.h
-            CM23_RTCESL_4.9.3_MCUX/MLIB/Include/MLIB_MacRnd_F16_Asmi.h
+	        CM23_RTCESL_4.9.3_MCUX/MLIB/Include/MLIB_MacRnd_F16_Asmi.h
             CM23_RTCESL_4.9.3_MCUX/MLIB/Include/MLIB_MacRnd_F32.h
             CM23_RTCESL_4.9.3_MCUX/MLIB/Include/MLIB_MacRnd_F32_Asmi.h
-	    CM23_RTCESL_4.9.3_MCUX/MLIB/Include/MLIB_MAU.h
+            CM23_RTCESL_4.9.3_MCUX/MLIB/Include/MLIB_MAU.h
             CM23_RTCESL_4.9.3_MCUX/MLIB/Include/MLIB_Mnac_A32.h
             CM23_RTCESL_4.9.3_MCUX/MLIB/Include/MLIB_Mnac_F16.h
             CM23_RTCESL_4.9.3_MCUX/MLIB/Include/MLIB_Mnac_F16_Asmi.h
@@ -4257,9 +4266,9 @@ if (CONFIG_MCUX_COMPONENT_middleware.rtcesl.cm23)
             CM23_RTCESL_4.9.3_MCUX/PCLIB/Include/PCLIB_Ctrl2P2Z_F16.h
             CM23_RTCESL_4.9.3_MCUX/PCLIB/Include/PCLIB_Ctrl3P3Z_F16.h
             CM23_RTCESL_4.9.3_MCUX/PCLIB/Include/PCLIB_CtrlPI_F16.h
-            CM23_RTCESL_4.9.3_MCUX/PCLIB/Include/PCLIB_CtrlPIandLPFilter_F16.h
-            CM23_RTCESL_4.9.3_MCUX/PCLIB/Include/PCLIB_CtrlPID_F16.h
-            CM23_RTCESL_4.9.3_MCUX/PCLIB/Include/pclib_types.h
+            CM23_RTCESL_4.9.3_MCUXPCLIB/Include/PCLIB_CtrlPIandLPFilter_F16.h
+            CM23_RTCESL_4.9.3_MCUXPCLIB/Include/PCLIB_CtrlPID_F16.h
+            CM23_RTCESL_4.9.3_MCUXPCLIB/Include/pclib_types.h
         TOOLCHAINS mcux armgcc
         CORES cm23
     )
