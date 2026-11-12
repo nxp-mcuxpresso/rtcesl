@@ -74,7 +74,7 @@ Follow these steps to set up a development environment on your machine.
       - ``CONFIG_CPU_CORTEX_M4`` + FPU - ``CM4F_RTCESL_4.8.1_MCUX``
       - ``CONFIG_CPU_CORTEX_M7`` + FPU - ``CM7F_RTCESL_4.8.1_MCUX``
       - ``CONFIG_CPU_CORTEX_M85`` - ``CM85F_RTCESL_4.9.0_MCUX``
-      - ``CONFIG_CPU_CORTEX_M23`` - ``CM23_RTCESL_4.9.1_MCUX``
+      - ``CONFIG_CPU_CORTEX_M23`` - ``CM23_RTCESL_4.9.3_MCUX``
       - ``CONFIG_CPU_CORTEX_M0`` / ``CONFIG_CPU_CORTEX_M0PLUS`` - ``CM0_RTCESL_4.9_MCUX``
 
     * The module adds the ``Include`` directory of every library to the global include
