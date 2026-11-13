@@ -3720,18 +3720,18 @@ if (CONFIG_MCUX_COMPONENT_middleware.rtcesl.cm23)
 
     mcux_add_source(
         SOURCES
-            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\amclib.h
-            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\AMCLIB_AngleTrackObsrv_F32.h
-            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\AMCLIB_CtrlFluxWkng_A32.h
-            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\AMCLIB_PMSMBemfObsrvAB_A32.h
-            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\AMCLIB_PMSMBemfObsrvDQ_A32.h
-            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\AMCLIB_PMSMBemfObsrvDQMAU_A32.h
-            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\AMCLIB_TrackObsrv_F32.h
-            CM23_RTCESL_4.9.3_IAR/AMCLIB\Include\amclib_types.h
-            CM23_RTCESL_4.9.3_IAR/GDFLIB\Include\gdflib.h
-            CM23_RTCESL_4.9.3_IAR/GDFLIB\Include\GDFLIB_FilterExp_F32.h
-            CM23_RTCESL_4.9.3_IAR/GDFLIB\Include\GDFLIB_FilterIIR1_F32.h
-            CM23_RTCESL_4.9.3_IAR/GDFLIB\Include\GDFLIB_FilterIIR2_F32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/amclib.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/AMCLIB_AngleTrackObsrv_F32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/AMCLIB_CtrlFluxWkng_A32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/AMCLIB_PMSMBemfObsrvAB_A32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/AMCLIB_PMSMBemfObsrvDQ_A32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/AMCLIB_PMSMBemfObsrvDQMAU_A32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/AMCLIB_TrackObsrv_F32.h
+            CM23_RTCESL_4.9.3_IAR/AMCLIB/Include/amclib_types.h
+            CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/gdflib.h
+            CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/GDFLIB_FilterExp_F32.h
+            CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/GDFLIB_FilterIIR1_F32.h
+            CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/GDFLIB_FilterIIR2_F32.h
             CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/GDFLIB_FilterMA_A32.h
             CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/GDFLIB_FilterMA_A32_Asmi.h
             CM23_RTCESL_4.9.3_IAR/GDFLIB/Include/gdflib_types.h
@@ -3905,18 +3905,18 @@ if (CONFIG_MCUX_COMPONENT_middleware.rtcesl.cm23)
 
     mcux_add_source(
         SOURCES
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\amclib.h
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\AMCLIB_AngleTrackObsrv_F32.h
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\AMCLIB_CtrlFluxWkng_A32.h
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\AMCLIB_PMSMBemfObsrvAB_A32.h
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\AMCLIB_PMSMBemfObsrvDQ_A32.h
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\AMCLIB_PMSMBemfObsrvDQMAU_A32.h
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\AMCLIB_TrackObsrv_F32.h
-            CM23_RTCESL_4.9.3_KEIL/AMCLIB\Include\amclib_types.h
-            CM23_RTCESL_4.9.3_KEIL/GDFLIB\Include\gdflib.h
-            CM23_RTCESL_4.9.3_KEIL/GDFLIB\Include\GDFLIB_FilterExp_F32.h
-            CM23_RTCESL_4.9.3_KEIL/GDFLIB\Include\GDFLIB_FilterIIR1_F32.h
-            CM23_RTCESL_4.9.3_KEIL/GDFLIB\Include\GDFLIB_FilterIIR2_F32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/amclib.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/AMCLIB_AngleTrackObsrv_F32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/AMCLIB_CtrlFluxWkng_A32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/AMCLIB_PMSMBemfObsrvAB_A32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/AMCLIB_PMSMBemfObsrvDQ_A32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/AMCLIB_PMSMBemfObsrvDQMAU_A32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/AMCLIB_TrackObsrv_F32.h
+            CM23_RTCESL_4.9.3_KEIL/AMCLIB/Include/amclib_types.h
+            CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/gdflib.h
+            CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/GDFLIB_FilterExp_F32.h
+            CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/GDFLIB_FilterIIR1_F32.h
+            CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/GDFLIB_FilterIIR2_F32.h
             CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/GDFLIB_FilterMA_A32.h
             CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/GDFLIB_FilterMA_A32_Asmi.h
             CM23_RTCESL_4.9.3_KEIL/GDFLIB/Include/gdflib_types.h
